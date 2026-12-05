@@ -1,0 +1,20 @@
+name: RedDelta
+options:
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  RedDelta:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.thga7171.reddelta
+        PRODUCT_NAME: Red Delta
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Red Delta
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        CODE_SIGNING_ALLOWED: NO
